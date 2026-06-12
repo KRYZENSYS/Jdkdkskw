@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hotspot Manager",
+  "description": "Monitor devices connected to your Wi-Fi hotspot, host a permission-portal for clients to voluntarily grant geolocation, camera, mic, and notifications, and view real-time statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
